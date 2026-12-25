@@ -250,6 +250,12 @@ To display a "no captions" message, add the custom element:
 
 For more examples, see the /demo folder.
 
+### AI Study Companion
+
+The responsive study companion at `/demo/study.html` combines YouTube playback with a local `.vtt` or `.srt` caption file. It supports synced caption seeking, browser read-aloud, transcript copying, and optional AI summaries, concepts, notes, quizzes, and transcript Q&A.
+
+YouTube does not expose caption tracks to this page automatically; provide a caption file you have access to. AI tools require the user's OpenAI API key and send the loaded transcript to OpenAI only when an AI action is requested. The key is kept in page memory and is not saved.
+
 Show captions for a video using the native caption tracy system, with a dynamic container height, custom color, and only showing timecode and the text.  The theme is set for dark, so the background will darker with lighter captions.
 
 ```html
